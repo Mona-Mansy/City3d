@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Extract project
-        run: unzip -q CityRider3D_Android_Project.zip
+        run: unzip -q CityRider3D.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
